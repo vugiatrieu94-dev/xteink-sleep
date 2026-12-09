@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude token · Xteink X3</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #222; font-family: system-ui, sans-serif; color: #aaa; }
+  img { max-height: 92vh; max-width: 96vw; border-radius: 12px; box-shadow: 0 4px 24px #000a; image-rendering: auto; }
+  p { margin: 8px 0 0; font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+<div>
+  <img id="s" src="sleep.bmp" alt="Màn hình ngủ token Claude">
+  <p>Tự cập nhật mỗi 10 phút</p>
+</div>
+<script>
+  // Tải lại ảnh mỗi 5 phút, thêm ?t= để trình duyệt không dùng bản cũ
+  setInterval(() => { document.getElementById('s').src = 'sleep.bmp?t=' + Date.now(); }, 5 * 60 * 1000);
+</script>
+</body>
+</html>
